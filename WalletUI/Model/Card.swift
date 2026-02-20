@@ -1,10 +1,3 @@
-//
-//  Card.swift
-//  WalletUI
-//
-//  Created by Shameem Reza on 13/3/22.
-//
-
 import SwiftUI
 
 // MARK: BANK CARDS MODEL
@@ -20,8 +13,11 @@ struct Card: Identifiable {
 // MARK: - CARD SAMPLE DATA
 
 var cards: [Card] = [
-    Card(name: "Benjamin Miles", cardNumber: "4929 0958 237 63677", cardImage: "card1"),
-    Card(name: "Steven Vance", cardNumber: "4179 2863 0168 7150", cardImage: "card2"),
-    Card(name: "Jonathan Hayes", cardNumber: "4716 2394 4688 5700", cardImage: "card3"),
-    Card(name: "Eldon Allen", cardNumber: "5295 8066 4295 5853", cardImage: "card4"),
+    Card(name: "Анна Смирнова", cardNumber: "4276 5500 1234 5678", cardImage: "card1"),
+    Card(name: "Дмитрий Волков", cardNumber: "5485 3200 8765 4321", cardImage: "card2"),
+    Card(name: "Елена Морозова", cardNumber: "2202 4500 9876 5432", cardImage: "card3"),
+    Card(name: "Александр Новиков", cardNumber: "5157 8900 3456 7890", cardImage: "card4"),
+    Card(name: "Мария Соколова", cardNumber: "4279 2100 6543 2109", cardImage: "card5"),
 ]
+
+
